@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Us</title>
+<link rel="manifest" href="/manifest.json" />
+<meta name="theme-color" content="#1a1625" />
+<link rel="apple-touch-icon" href="/icon-192.png" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="auth-screen" class="screen">
+    <h1>Us</h1>
+    <input id="auth-email" placeholder="email" />
+    <input id="auth-password" type="password" placeholder="password" />
+    <input id="auth-name" placeholder="your name (signup only)" />
+    <button id="btn-login">Log in</button>
+    <button id="btn-signup">Sign up</button>
+    <p id="auth-error" class="error"></p>
+  </div>
+
+  <div id="pair-screen" class="screen hidden">
+    <h2>Pair up</h2>
+    <button id="btn-create-invite">Create invite code</button>
+    <p id="invite-code"></p>
+    <input id="join-code" placeholder="enter partner's code" />
+    <button id="btn-join">Join</button>
+  </div>
+
+  <div id="main-screen" class="screen hidden">
+    <nav>
+      <button data-tab="chat" class="tab-btn active">Chat</button>
+      <button data-tab="pet" class="tab-btn">Pet</button>
+      <button data-tab="map" class="tab-btn">Map</button>
+    </nav>
+
+    <div id="tab-chat" class="tab">
+      <div id="presence-dot"></div>
+      <div id="messages"></div>
+      <div class="composer">
+        <input id="chat-input" placeholder="say something..." />
+        <button id="btn-send">Send</button>
+        <button id="btn-record">🎙️</button>
+      </div>
+    </div>
+
+    <div id="tab-pet" class="tab hidden">
+      <h2 id="pet-name">Bean</h2>
+      <div id="pet-affection">Affection: 0</div>
+      <button id="btn-feed">Feed / interact</button>
+    </div>
+
+    <div id="tab-map" class="tab hidden">
+      <button id="btn-toggle-location">Share my location: OFF</button>
+      <p id="partner-location">Partner location not shared yet.</p>
+    </div>
+  </div>
+
+<script src="/app.js"></script>
+</body>
+</html>
